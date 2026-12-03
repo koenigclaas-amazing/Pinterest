@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop My Favorite Finds | Affiliate & Etsy Picks</title>
+  <meta name="description" content="Curated affiliate links and handmade Etsy finds. Discover unique products I love and recommend.">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: #f8f5f2;
+      color: #2c2c2c;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #2c2c2c;
+      color: #f8f5f2;
+      text-align: center;
+      padding: 3rem 1.5rem 2.5rem;
+    }
+
+    header h1 {
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      opacity: 0.85;
+      max-width: 520px;
+      margin: 0 auto;
+      font-weight: 300;
+    }
+
+    /* Main content */
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+
+    /* About / Note section */
+    .about-section {
+      background: white;
+      border-radius: 14px;
+      padding: 2rem 1.75rem;
+      margin-bottom: 2.75rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+      border: 1px solid #ebe6e0;
+    }
+
+    .about-section h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+      color: #2c2c2c;
+    }
+
+    .about-section p {
+      font-size: 1.05rem;
+      color: #555;
+      line-height: 1.7;
+      max-width: 680px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.45rem;
+      margin-bottom: 1.75rem;
+      color: #2c2c2c;
+      font-weight: 600;
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 3px 14px rgba(0,0,0,0.05);
+      border: 1px solid #ebe6e0;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 210px;
+      background: #f0ebe6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .placeholder-img {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.8rem;
+      color: #c9c0b6;
+      background: linear-gradient(135deg, #f5f0eb, #ebe4dc);
+    }
+
+    .badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #2c2c2c;
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .badge.etsy {
+      background: #c45c26;
+    }
+
+    .product-info {
+      padding: 1.2rem 1.25rem 1.4rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-info h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.35rem;
+      color: #2c2c2c;
+      font-weight: 600;
+    }
+
+    .product-info p {
+      font-size: 0.92rem;
+      color: #666;
+      margin-bottom: 1rem;
+      flex-grow: 1;
+      line-height: 1.5;
+    }
+
+    .price {
+      font-size: 1.15rem;
+      font-weight: 650;
+      color: #2c2c2c;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      padding: 0.7rem 1.2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-primary {
+      background: #2c2c2c;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #1a1a1a;
+      transform: scale(1.02);
+    }
+
+    .btn-etsy {
+      background: #c45c26;
+      color: white;
+    }
+
+    .btn-etsy:hover {
+      background: #a84c1e;
+      transform: scale(1.02);
+    }
+
+    /* Disclaimer */
+    .disclaimer {
+      background: #f3eee8;
+      border: 1px solid #e5ddd3;
+      border-radius: 12px;
+      padding: 1.4rem 1.5rem;
+      margin-top: 1rem;
+      text-align: center;
+      font-size: 0.88rem;
+      color: #666;
+    }
+
+    .disclaimer strong {
+      color: #2c2c2c;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2.2rem 1rem;
+      background: #2c2c2c;
+      color: #a8a8a8;
+      font-size: 0.88rem;
+    }
+
+    footer p {
+      margin-bottom: 0.35rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header {
+        padding: 2.4rem 1.2rem 2rem;
+      }
+
+      header h1 {
+        font-size: 1.7rem;
+      }
+
+      .about-section {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Shop My Favorite Finds</h1>
+    <p>Hand-picked affiliate recommendations & unique Etsy treasures I love</p>
+  </header>
+
+  <main>
+
+    <!-- WRITE SOMETHING HERE -->
+    <section class="about-section">
+      <h2>A little note from me</h2>
+      <p>
+        Welcome! This is where I share products I actually love and use. 
+        Whether it's a cozy home find, a handmade piece from Etsy, or something I discovered and can't stop recommending — you'll find it here. 
+        Feel free to replace this text with your own story, tip, or whatever you want to say.
+      </p>
+    </section>
+
+    <h2 class="section-title">Featured Picks</h2>
+
+    <div class="product-grid">
+
+      <!-- Product 1 - Affiliate -->
+      <article class="product-card">
+        <div class="product-image">
+          <div class="placeholder-img">🛍️</div>
+          <span class="badge">Affiliate</span>
+        </div>
+        <div class="product-info">
+          <h3>Cozy Knit Throw Blanket</h3>
+          <p>Soft, oversized throw perfect for movie nights. Available in 5 colors.</p>
+          <div class="price">$49.99</div>
+          <a href="#" class="btn btn-primary" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </article>
+
+      <!-- Product 2 - Etsy -->
+      <article class="product-card">
+        <div class="product-image">
+          <div class="placeholder-img">✨</div>
+          <span class="badge etsy">Etsy</span>
+        </div>
+        <div class="product-info">
+          <h3>Handmade Ceramic Mug</h3>
+          <p>Unique wheel-thrown mug with speckled glaze. Each one is one-of-a-kind.</p>
+          <div class="price">$28.00</div>
+          <a href="#" class="btn btn-etsy" target="_blank" rel="noopener">View on Etsy →</a>
+        </div>
+      </article>
+
+      <!-- Product 3 - Affiliate -->
+      <article class="product-card">
+        <div class="product-image">
+          <div class="placeholder-img">💄</div>
+          <span class="badge">Affiliate</span>
+        </div>
+        <div class="product-info">
+          <h3>Minimalist Gold Hoop Earrings</h3>
+          <p>Lightweight 14k gold-plated hoops that go with everything.</p>
+          <div class="price">$24.50</div>
+          <a href="#" class="btn btn-primary" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </article>
+
+      <!-- Product 4 - Etsy -->
+      <article class="product-card">
+        <div class="product-image">
+          <div class="placeholder-img">🪴</div>
+          <span class="badge etsy">Etsy</span>
+        </div>
+        <div class="product-info">
+          <h3>Macrame Plant Hanger</h3>
+          <p>Boho-style plant hanger made with natural cotton rope. Fits 6–8" pots.</p>
+          <div class="price">$32.00</div>
+          <a href="#" class="btn btn-etsy" target="_blank" rel="noopener">View on Etsy →</a>
+        </div>
+      </article>
+
+      <!-- Product 5 - Affiliate -->
+      <article class="product-card">
+        <div class="product-image">
+          <div class="placeholder-img">📚</div>
+          <span class="badge">Affiliate</span>
+        </div>
+        <div class="product-info">
+          <h3>Leather-Bound Journal</h3>
+          <p>Premium hardcover notebook with 200 lined pages. Perfect for journaling.</p>
+          <div class="price">$36.00</div>
+          <a href="#" class="btn btn-primary" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </article>
+
+      <!-- Product 6 - Etsy -->
+      <article class="product-card">
+        <div class="product-image">
+          <div class="placeholder-img">🕯️</div>
+          <span class="badge etsy">Etsy</span>
+        </div>
+        <div class="product-info">
+          <h3>Soy Candle Trio Set</h3>
+          <p>Hand-poured soy candles in three calming scents. Clean burn, 40+ hours each.</p>
+          <div class="price">$42.00</div>
+          <a href="#" class="btn btn-etsy" target="_blank" rel="noopener">View on Etsy →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="disclaimer">
+      <p><strong>Disclosure:</strong> Some of the links above are affiliate links. This means I may earn a small commission if you make a purchase, at no extra cost to you. Etsy items are linked to the original shops. Thank you for supporting my recommendations!</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 My Favorite Finds · Made for Pinterest sharing</p>
+    <p>Replace all # links and placeholder images with your real products</p>
+  </footer>
+
+</body>
+</html>
