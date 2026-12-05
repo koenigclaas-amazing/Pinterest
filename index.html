@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shop My Favorite Finds | Affiliate & Etsy Picks</title>
-  <meta name="description" content="Curated affiliate links and handmade Etsy finds. Discover unique products I love and recommend.">
+  <title>Salty Ascent | Botanical Prints & Holiday Art</title>
+  <meta name="description" content="Beautiful botanical watercolor prints by Salty Ascent. Mistletoe, Poinsettia, Scots Pine, English Holly and more. Shop on Etsy.">
   
   <style>
     * {
@@ -14,249 +14,268 @@
     }
 
     body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background-color: #f8f5f2;
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background-color: #fdfcf9;
       color: #2c2c2c;
       line-height: 1.6;
     }
 
     /* Header */
     header {
-      background: #2c2c2c;
-      color: #f8f5f2;
+      background: #1a1a1a;
+      color: #fdfcf9;
       text-align: center;
-      padding: 3rem 1.5rem 2.5rem;
+      padding: 2.8rem 1.5rem 2.2rem;
     }
 
     header h1 {
-      font-size: 2.1rem;
-      font-weight: 600;
-      margin-bottom: 0.6rem;
-      letter-spacing: -0.5px;
+      font-size: 2.4rem;
+      font-weight: 400;
+      letter-spacing: 3px;
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
     }
 
     header p {
-      font-size: 1.05rem;
-      opacity: 0.85;
-      max-width: 520px;
-      margin: 0 auto;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 0.95rem;
+      opacity: 0.8;
+      letter-spacing: 1px;
       font-weight: 300;
     }
 
-    /* Main content */
+    /* Main */
     main {
-      max-width: 1100px;
+      max-width: 1000px;
       margin: 0 auto;
-      padding: 2.5rem 1.25rem;
+      padding: 2.5rem 1.25rem 3rem;
     }
 
-    /* About / Note section */
+    /* Hero Image */
+    .hero {
+      margin-bottom: 2.5rem;
+      text-align: center;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 900px;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+
+    .hero-caption {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 0.85rem;
+      color: #777;
+      margin-top: 0.8rem;
+      font-style: italic;
+    }
+
+    /* About section */
     .about-section {
       background: white;
-      border-radius: 14px;
-      padding: 2rem 1.75rem;
-      margin-bottom: 2.75rem;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
-      border: 1px solid #ebe6e0;
+      border: 1px solid #eae6df;
+      border-radius: 10px;
+      padding: 2rem 1.8rem;
+      margin-bottom: 3rem;
+      text-align: center;
     }
 
     .about-section h2 {
-      font-size: 1.25rem;
-      font-weight: 600;
-      margin-bottom: 0.85rem;
-      color: #2c2c2c;
+      font-size: 1.35rem;
+      font-weight: 400;
+      margin-bottom: 1rem;
+      letter-spacing: 1px;
     }
 
     .about-section p {
+      font-family: 'Segoe UI', system-ui, sans-serif;
       font-size: 1.05rem;
       color: #555;
-      line-height: 1.7;
-      max-width: 680px;
+      max-width: 620px;
+      margin: 0 auto;
+      line-height: 1.75;
     }
 
+    /* Section title */
     .section-title {
       text-align: center;
-      font-size: 1.45rem;
-      margin-bottom: 1.75rem;
-      color: #2c2c2c;
-      font-weight: 600;
+      font-size: 1.5rem;
+      font-weight: 400;
+      margin-bottom: 1.8rem;
+      letter-spacing: 1.5px;
     }
 
     /* Product Grid */
     .product-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 1.5rem;
       margin-bottom: 3rem;
     }
 
     .product-card {
       background: white;
-      border-radius: 14px;
+      border: 1px solid #eae6df;
+      border-radius: 10px;
       overflow: hidden;
-      box-shadow: 0 3px 14px rgba(0,0,0,0.05);
-      border: 1px solid #ebe6e0;
       transition: transform 0.25s ease, box-shadow 0.25s ease;
-      display: flex;
-      flex-direction: column;
+      text-align: center;
     }
 
     .product-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.07);
     }
 
     .product-image {
-      width: 100%;
-      height: 210px;
-      background: #f0ebe6;
+      height: 200px;
+      background: #f7f4ef;
       display: flex;
       align-items: center;
       justify-content: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .product-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .placeholder-img {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.8rem;
-      color: #c9c0b6;
-      background: linear-gradient(135deg, #f5f0eb, #ebe4dc);
-    }
-
-    .badge {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      background: #2c2c2c;
-      color: white;
-      font-size: 0.7rem;
-      font-weight: 600;
-      padding: 4px 11px;
-      border-radius: 20px;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-    }
-
-    .badge.etsy {
-      background: #c45c26;
+      font-size: 3.2rem;
+      color: #b8b0a4;
     }
 
     .product-info {
-      padding: 1.2rem 1.25rem 1.4rem;
-      flex-grow: 1;
-      display: flex;
-      flex-direction: column;
+      padding: 1.3rem 1rem 1.5rem;
     }
 
     .product-info h3 {
-      font-size: 1.1rem;
-      margin-bottom: 0.35rem;
-      color: #2c2c2c;
-      font-weight: 600;
-    }
-
-    .product-info p {
-      font-size: 0.92rem;
-      color: #666;
-      margin-bottom: 1rem;
-      flex-grow: 1;
-      line-height: 1.5;
-    }
-
-    .price {
       font-size: 1.15rem;
-      font-weight: 650;
-      color: #2c2c2c;
+      font-weight: 400;
+      margin-bottom: 0.3rem;
+      letter-spacing: 0.5px;
+    }
+
+    .product-info .latin {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: #888;
+      font-style: italic;
       margin-bottom: 1rem;
     }
 
     .btn {
       display: inline-block;
-      text-align: center;
-      padding: 0.7rem 1.2rem;
-      border-radius: 8px;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      padding: 0.65rem 1.4rem;
+      border-radius: 6px;
       text-decoration: none;
-      font-weight: 600;
+      font-weight: 500;
       font-size: 0.9rem;
       transition: background 0.2s ease, transform 0.15s ease;
     }
 
     .btn-primary {
-      background: #2c2c2c;
+      background: #1a1a1a;
       color: white;
     }
 
     .btn-primary:hover {
+      background: #000;
+      transform: scale(1.03);
+    }
+
+    /* Shop CTA */
+    .shop-cta {
       background: #1a1a1a;
-      transform: scale(1.02);
-    }
-
-    .btn-etsy {
-      background: #c45c26;
-      color: white;
-    }
-
-    .btn-etsy:hover {
-      background: #a84c1e;
-      transform: scale(1.02);
-    }
-
-    /* Disclaimer */
-    .disclaimer {
-      background: #f3eee8;
-      border: 1px solid #e5ddd3;
-      border-radius: 12px;
-      padding: 1.4rem 1.5rem;
-      margin-top: 1rem;
+      color: #fdfcf9;
       text-align: center;
-      font-size: 0.88rem;
-      color: #666;
+      padding: 2.5rem 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 2.5rem;
     }
 
-    .disclaimer strong {
-      color: #2c2c2c;
+    .shop-cta h2 {
+      font-size: 1.5rem;
+      font-weight: 400;
+      margin-bottom: 0.8rem;
+      letter-spacing: 1px;
+    }
+
+    .shop-cta p {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 1rem;
+      opacity: 0.85;
+      margin-bottom: 1.5rem;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn-light {
+      background: #fdfcf9;
+      color: #1a1a1a;
+    }
+
+    .btn-light:hover {
+      background: #fff;
+      transform: scale(1.03);
+    }
+
+    /* Note section */
+    .note-section {
+      background: #f7f4ef;
+      border-radius: 10px;
+      padding: 1.8rem 1.5rem;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .note-section h2 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-bottom: 0.8rem;
+      letter-spacing: 0.5px;
+    }
+
+    .note-section p {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 0.98rem;
+      color: #555;
+      max-width: 580px;
+      margin: 0 auto;
+      line-height: 1.7;
     }
 
     /* Footer */
     footer {
       text-align: center;
-      padding: 2.2rem 1rem;
-      background: #2c2c2c;
-      color: #a8a8a8;
-      font-size: 0.88rem;
+      padding: 2rem 1rem;
+      background: #1a1a1a;
+      color: #999;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 0.85rem;
     }
 
-    footer p {
-      margin-bottom: 0.35rem;
+    footer a {
+      color: #d4cfc5;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: white;
     }
 
     /* Responsive */
     @media (max-width: 600px) {
-      header {
-        padding: 2.4rem 1.2rem 2rem;
-      }
-
       header h1 {
-        font-size: 1.7rem;
-      }
-
-      .about-section {
-        padding: 1.5rem 1.25rem;
+        font-size: 1.8rem;
+        letter-spacing: 2px;
       }
 
       .product-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      .product-image {
+        height: 150px;
+        font-size: 2.4rem;
       }
     }
   </style>
@@ -264,120 +283,93 @@
 <body>
 
   <header>
-    <h1>Shop My Favorite Finds</h1>
-    <p>Hand-picked affiliate recommendations & unique Etsy treasures I love</p>
+    <h1>Salty Ascent</h1>
+    <p>Botanical Prints & Holiday Art</p>
   </header>
 
   <main>
 
-    <!-- WRITE SOMETHING HERE -->
+    <!-- Hero Image of the prints -->
+    <div class="hero">
+      <img src="salty-ascent-prints.jpg" alt="Salty Ascent botanical prints - Mistletoe, Poinsettia, Scots Pine, English Holly">
+      <p class="hero-caption">Christmas Botanical Collection</p>
+    </div>
+
+    <!-- About / Note -->
     <section class="about-section">
-      <h2>A little note from me</h2>
+      <h2>About the Collection</h2>
       <p>
-        Welcome! This is where I share products I actually love and use. 
-        Whether it's a cozy home find, a handmade piece from Etsy, or something I discovered and can't stop recommending — you'll find it here. 
-        Feel free to replace this text with your own story, tip, or whatever you want to say.
+        Delicate watercolor studies of classic winter botanicals. 
+        Each print is carefully illustrated to bring quiet beauty and seasonal charm into your home. 
+        Perfect for holiday decorating, thoughtful gifting, or year-round botanical lovers.
       </p>
     </section>
 
-    <h2 class="section-title">Featured Picks</h2>
+    <h2 class="section-title">Featured Prints</h2>
 
     <div class="product-grid">
 
-      <!-- Product 1 - Affiliate -->
       <article class="product-card">
-        <div class="product-image">
-          <div class="placeholder-img">🛍️</div>
-          <span class="badge">Affiliate</span>
-        </div>
+        <div class="product-image">🌿</div>
         <div class="product-info">
-          <h3>Cozy Knit Throw Blanket</h3>
-          <p>Soft, oversized throw perfect for movie nights. Available in 5 colors.</p>
-          <div class="price">$49.99</div>
-          <a href="#" class="btn btn-primary" target="_blank" rel="noopener sponsored">Shop Now →</a>
+          <h3>Mistletoe</h3>
+          <p class="latin">Viscum album</p>
+          <a href="https://saltyascent.etsy.com" class="btn btn-primary" target="_blank" rel="noopener">Shop Print</a>
         </div>
       </article>
 
-      <!-- Product 2 - Etsy -->
       <article class="product-card">
-        <div class="product-image">
-          <div class="placeholder-img">✨</div>
-          <span class="badge etsy">Etsy</span>
-        </div>
+        <div class="product-image">🌺</div>
         <div class="product-info">
-          <h3>Handmade Ceramic Mug</h3>
-          <p>Unique wheel-thrown mug with speckled glaze. Each one is one-of-a-kind.</p>
-          <div class="price">$28.00</div>
-          <a href="#" class="btn btn-etsy" target="_blank" rel="noopener">View on Etsy →</a>
+          <h3>Poinsettia</h3>
+          <p class="latin">Euphorbia pulcherrima</p>
+          <a href="https://saltyascent.etsy.com" class="btn btn-primary" target="_blank" rel="noopener">Shop Print</a>
         </div>
       </article>
 
-      <!-- Product 3 - Affiliate -->
       <article class="product-card">
-        <div class="product-image">
-          <div class="placeholder-img">💄</div>
-          <span class="badge">Affiliate</span>
-        </div>
+        <div class="product-image">🌲</div>
         <div class="product-info">
-          <h3>Minimalist Gold Hoop Earrings</h3>
-          <p>Lightweight 14k gold-plated hoops that go with everything.</p>
-          <div class="price">$24.50</div>
-          <a href="#" class="btn btn-primary" target="_blank" rel="noopener sponsored">Shop Now →</a>
+          <h3>Scots Pine</h3>
+          <p class="latin">Pinus sylvestris</p>
+          <a href="https://saltyascent.etsy.com" class="btn btn-primary" target="_blank" rel="noopener">Shop Print</a>
         </div>
       </article>
 
-      <!-- Product 4 - Etsy -->
       <article class="product-card">
-        <div class="product-image">
-          <div class="placeholder-img">🪴</div>
-          <span class="badge etsy">Etsy</span>
-        </div>
+        <div class="product-image">🍃</div>
         <div class="product-info">
-          <h3>Macrame Plant Hanger</h3>
-          <p>Boho-style plant hanger made with natural cotton rope. Fits 6–8" pots.</p>
-          <div class="price">$32.00</div>
-          <a href="#" class="btn btn-etsy" target="_blank" rel="noopener">View on Etsy →</a>
-        </div>
-      </article>
-
-      <!-- Product 5 - Affiliate -->
-      <article class="product-card">
-        <div class="product-image">
-          <div class="placeholder-img">📚</div>
-          <span class="badge">Affiliate</span>
-        </div>
-        <div class="product-info">
-          <h3>Leather-Bound Journal</h3>
-          <p>Premium hardcover notebook with 200 lined pages. Perfect for journaling.</p>
-          <div class="price">$36.00</div>
-          <a href="#" class="btn btn-primary" target="_blank" rel="noopener sponsored">Shop Now →</a>
-        </div>
-      </article>
-
-      <!-- Product 6 - Etsy -->
-      <article class="product-card">
-        <div class="product-image">
-          <div class="placeholder-img">🕯️</div>
-          <span class="badge etsy">Etsy</span>
-        </div>
-        <div class="product-info">
-          <h3>Soy Candle Trio Set</h3>
-          <p>Hand-poured soy candles in three calming scents. Clean burn, 40+ hours each.</p>
-          <div class="price">$42.00</div>
-          <a href="#" class="btn btn-etsy" target="_blank" rel="noopener">View on Etsy →</a>
+          <h3>English Holly</h3>
+          <p class="latin">Ilex aquifolium</p>
+          <a href="https://saltyascent.etsy.com" class="btn btn-primary" target="_blank" rel="noopener">Shop Print</a>
         </div>
       </article>
 
     </div>
 
-    <div class="disclaimer">
-      <p><strong>Disclosure:</strong> Some of the links above are affiliate links. This means I may earn a small commission if you make a purchase, at no extra cost to you. Etsy items are linked to the original shops. Thank you for supporting my recommendations!</p>
+    <!-- Main Shop CTA -->
+    <div class="shop-cta">
+      <h2>Visit the Shop</h2>
+      <p>Browse the full collection of botanical prints and more on Etsy.</p>
+      <a href="https://saltyascent.etsy.com" class="btn btn-light" target="_blank" rel="noopener">Shop Salty Ascent on Etsy →</a>
     </div>
+
+    <!-- Personal note section -->
+    <section class="note-section">
+      <h2>A note from the artist</h2>
+      <p>
+        Thank you for stopping by. These prints are created with care and a love for quiet natural details. 
+        Replace this text with your own message, story, or greeting if you'd like.
+      </p>
+    </section>
+
   </main>
 
   <footer>
-    <p>© 2026 My Favorite Finds · Made for Pinterest sharing</p>
-    <p>Replace all # links and placeholder images with your real products</p>
+    <p>© 2026 Salty Ascent</p>
+    <p style="margin-top: 0.4rem;">
+      <a href="https://saltyascent.etsy.com" target="_blank" rel="noopener">saltyascent.etsy.com</a>
+    </p>
   </footer>
 
 </body>
